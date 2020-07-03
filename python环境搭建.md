@@ -8,7 +8,8 @@ https://www.anaconda.com/products/individual
 
 打开网站拖到最下方
 
-![image-1](python%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.assets/image-1.png)
+
+![image-1](https://raw.githubusercontent.com/wiki/itainf/aiphoto.wiki/python%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.assets/image-1.png)
 
 根据自己的开发环境继续选择要安装的版本
 
