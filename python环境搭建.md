@@ -8,8 +8,7 @@ https://www.anaconda.com/products/individual
 
 打开网站拖到最下方
 
-
-![image-1](python环境准备.assets/image-1.png)
+![](https://raw.githubusercontent.com/wiki/itainf/aiphoto/python%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.assets/image-1.png)
 
 根据自己的开发环境继续选择要安装的版本
 
@@ -23,7 +22,7 @@ https://www.anaconda.com/products/individual
 
 
 
-![image-2](python%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.assets/image-2.png)
+![](https://raw.githubusercontent.com/wiki/itainf/aiphoto/python%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87.assets/image-2.png)
 
 点击创建之后，会在anaconda 的安装目录下的envs 中创建一个python环境，这里多了个 idphoto文件夹，是我们刚才创建环境的时候输入的名字，文件夹内容就是我们的python环境
 
